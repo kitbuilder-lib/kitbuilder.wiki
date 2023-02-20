@@ -1,0 +1,1 @@
+Syntax documentation describes rules that apply when writing YAML definition files for KitBuilder.
